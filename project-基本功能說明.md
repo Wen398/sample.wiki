@@ -15,6 +15,10 @@
 6. 指定負責人(Assignees)
 - 點進issue可以添加sub-issue，會有進度條
 
+### 若需要創建依賴關係
+- 在 issue 內文中使用 **depends on #123** 的方法 tag 前置任務
+- 將前置任務設為 sub-issue
+
 ## 進入到 Wiki 頁面
 - 用於存放開發文檔，說明文件等不會變動的東西
 
